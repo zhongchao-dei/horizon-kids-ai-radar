@@ -1,0 +1,23 @@
+---
+layout: default
+title: "K12 AI 低分待观察资讯: 2026-12-07 (ZH)"
+date: 2026-12-07
+lang: zh
+artifact: low-score-watchlist
+---
+
+> 收录当天未进入家长端或教师端选题池，且两端评分均低于 4.0 分的 3 条资讯。
+
+> 仅供回看方向，不进入长期知识页，也不代表内容错误或永远无价值。
+
+## 1. [联合国儿童基金会招聘融合学校建设与能力建设顾问](https://news.google.com/rss/articles/CBMipAJBVV95cUxOVEpTa252ZzZFMXYza2xqYmw1MmRsU3N4SW04QkZZWlNmdHlka05mcjc0M3lHRUxYd0hYYUthV0xac3V5QTl5c1NaMFFBYVd1SU1sTWlpSlRZb1BMMTJWVU4wSTVOelFZR3NKQ0J0a0dXdFZrOVRzMThiLWJWSGxrOG1qZ3FMWmVnRWw2dzRuRE41NExoUDkwMHl3d2ZQR1ptZWNpb0hFZnNpQktkRUppbEdnR2RBNUJZM2p3R2d2TDdmUThjZkN6TDdYQk5BQnoyZGNhS0Zwb1pXczVEREtFdnM0Q0RkUG1vckl4bmtNTXdCbmd6LXhqWGZqREFaSEFNaVdzaGNNWHVKYm55dDlwUDVUVTFudk92TUpFWVczNFNFU3RU?oc=5)
+
+- 简要概述：该内容为联合国儿童基金会发布的为期13个月的远程国家顾问招聘通知，旨在支持融合学校建模及能力建设活动。
+
+## 2. [联合国儿童基金会发布塔吉克斯坦数字影响官员招聘公告](https://news.google.com/rss/articles/CBMipwFBVV95cUxQdkFibDFJYlFYeVBQcVo0NWNiMjU0QXR0eU5XaTVscWR0dE5LbmNqMlprdDdlTm54V3pNdXlhcldBalhzZV84U1pWSlg5RktHYWRmTkhwQUNKSnZabUpHdjZfMEpUT0lWd1c2NnVnRU1ZeGo5NkxpRko4ZGNPZ1BncUpvRHdzVVZtWXdVaDNXVE5KeEdKazJoMHJSLWU3bkJQWmUxWFVPbw?oc=5)
+
+- 简要概述：联合国儿童基金会（UNICEF）发布了位于塔吉克斯坦杜尚别的数字影响官员（NO-2）全职招聘公告。
+
+## 3. [联合国儿童基金会发布多哥健康与营养官员招聘启事](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZ3FGRVpmX2dxYTRadndkNFBiN2N4cGtleEd1UllpQ0wzam5Wa1VpS3JKdDVqZ1dTRHJrWGZZX3JJb2xzMlJ1Q3FFNUNvaUpUZVFtUS1mU3c3Sm5WOXBqRjdJalR1N0FRbVo5S0c1NU1iTjgycjVQdF8wWWhQaC1nUDdocHJTdVhlLW8yWVJBSWViV2FXUUxoY25uclV2U3djVEw0M1pFbG9IVWFzRDlNSUVUVll2a2RwUVhpTFZTRVFkMUJSYUo2Ng?oc=5)
+
+- 简要概述：联合国儿童基金会（UNICEF）发布招聘信息，招募一名工作地点位于多哥洛美、合同期为11个月的临时健康与营养官员（NO-2级别）。 该岗位旨在支持西非和中非地区的联合国儿童与公共卫生项目，帮助改善当地儿童和妇女的健康与营养状况。 该岗位编号为 #129708，属于联合国儿童基金会西非与中非区域办公室管辖下的本国专业人员临时任命（NO-2级）。
