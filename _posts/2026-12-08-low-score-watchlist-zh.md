@@ -1,0 +1,67 @@
+---
+layout: default
+title: "K12 AI 低分待观察资讯: 2026-12-08 (ZH)"
+date: 2026-12-08
+lang: zh
+artifact: low-score-watchlist
+---
+
+> 收录当天未进入家长端或教师端选题池，且两端评分均低于 4.0 分的 14 条资讯。
+
+> 仅供回看方向，不进入长期知识页，也不代表内容错误或永远无价值。
+
+## 1. [凯博实验学校总校长刘煜炎：让孩子赢在AI时代，靠的是创造力与真就业](https://news.google.com/rss/articles/CBMi4AJBVV95cUxOQmREOEwza21Ra2ZfeWtsRXp2M0I2Q09lZGRVUTlVY0tFdzhsVWJwTnQ1RWMtTHlKUHZRSG95WTRLa0FFMy1WM0dYRXkxa0FIb3NUalp0SHJFOC1YTTRYOHFVS01nelFXckpSTm1PNGhhSFhPblQtZ0hpRzhSY05mX3pVakFDSHg1V2xTTjdWNUk3VmFmVHd1ekNtdlpEd2x0ZXh4WktYYzlqUUI0YjItZjlzZ1FIOVpUcUxNTkJaXzNsbWh6dEFwYlZvaDlJZDFDdkxzS0RFTGVPa1ZtN2Y4U3R0NkhXQzFSMGZzMEduNTNwdW1Pb09tb0lpSnFYSlZfNm1TVmJIY2QtZE9EWVdCQ2lKbGpwQ2ROdmdIcllad2Y1Wk5sdjBhUXpMZXJMWHVxREgxY3ZMUlpIYVpXYTJNNGxpWURmODdRbnI5TERnU1didWNrc2Q2NWNTb1FMMkFk?oc=5)
+
+- 简要概述：文章表达了凯博实验学校总校长刘煜炎关于AI时代教育的观点，强调培养孩子的创造力与未来就业能力。
+
+## 2. [南部非洲儿童在区域儿童权利会议上呼吁领导人保障数字世界安全](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVWtKT3hxZDJ1X19aeTItRDNpUzlscVlWZ3hocThSQXhSM2ttbGFhbjdSSFVOSHpaanVwRVFLYkE2cU5XUHJZcTNhUFd2QklveDJmcDlzRHRaRU1YRDdEOVlPN1ZYYmoxMllrMTFCdW5CRkJXYjlaZi1IRHFXRjBDRFd6TDNMdU45b1dCbV9Hd28tUGUwelhtbWlwU1ZuRXFBQ3JQczFwLVdPS1pKb1dVajNyYk9FRXdKN2lPMU5saFdwQQ?oc=5)
+
+- 简要概述：在联合国儿童基金会主办的南部非洲区域会议上，儿童代表呼吁各国领导人加强监管与保护机制，打造更安全的网络环境。
+
+## 3. [英国教育部发布独立学校警告通知与执法信函数据](https://www.gov.uk/government/publications/independent-schools-warning-notices)
+
+- 简要概述：英国教育部更新了未能达到法定独立学校标准的私立学校名单及相关监管警告信息。
+
+## 4. [北京市职业指导暖心月系列活动启动](https://news.google.com/rss/articles/CBMif0FVX3lxTE9aYUdIbEExaGZvSUFaelpRV1c1SHl3RElGMjRNdmxscEg1MjRxaTdhRjFxTVVsZUk0dHpkV2tHMldXaDNQRkFYNUpZOWpHOUFaZnpYVXpNNUZKLVNtazluQXZRRFN3U2JSZmdRYVFfTV9oQ01NS2V3S3duQ3o4ODA?oc=5)
+
+- 简要概述：北京市启动职业指导暖心月系列活动，为求职者提供就业指导与职业规划服务。
+
+## 5. [联合国儿童基金会招募全球儿童保护与暴力预防顾问专家库人员](https://news.google.com/rss/articles/CBMitwJBVV95cUxNdnpSX292aVVHbzQzMDBTMXFmY19ST3JXb3FsWXhxeWREbll2VmI2TTh2VUtndFFPUHVqQUlVSTRvUy1sU1V6V1FseHUtak5zRXpZNHcwLWxNYkZ6b0E0bnNRbzYwRWo0VWNqUEwwdXNRWS1RMjRnNjY5RkNmWGt5bmNJZER3QVNwZlJ0ZTJnX3EtWFJSWGkxZmFCNThNdDI1VzJnNHhzZS0wVk5WdC1VSG16MzhVTnNqUkp6YUQ1Z3NHMmJvdGdMREVyMFhqYlJEUWFXaFRtSTlnSjBTalF3LWlZZF9jRmNnVkYwU2k0a3RaY3IyQUZiMWVrWWpYSWJUYkJydU1NRmRzeGZNcVdNd2RPWXp6b3lTVlBoUDdMekhIcS1Eb1VMd3FUVDl5RktSVnltM1FCUQ?oc=5)
+
+- 简要概述：联合国儿童基金会（UNICEF）发布招募公告，建立预防暴力与回应解决方案领域的远程儿童保护顾问专家库。
+
+## 6. [中文标题待补译](https://www.microsoft.com/en-us/education/blog/2026/12/empowering-active-learning-and-creative-thinking-this-computer-science-education-week/)
+
+- 简要概述：中文概述待补译，请查看原文链接。
+
+## 7. [英国教育部发布高等教育机构 Prevent 职责说明指南](https://www.gov.uk/government/publications/explaining-prevent-to-staff-and-students-in-higher-education)
+
+- 简要概述：英国教育部面向高等教育机构发布指南，旨在帮助教职工与学生了解并执行防范激进化与恐怖主义（Prevent duty）的法定合规要求。
+
+## 8. [中文标题待补译](https://news.google.com/rss/articles/CBMizAJBVV95cUxNOFMwTU9NSVRVeTNYbE5kWFotWWNDNHBXZzJFSVlOREtlTzhiVFhXN3p3emE1bXp6cmdwdy1na2VjM08wQVBYcXZ6Z0JCOXpncjFfcmoydWZYVGw2QTVsRmZ6VUFqckpQOUx1YmRWck1rREo5QUNrcGF1UldrdlJlUmxtZ19wRC1JN0ZsU2xZTjhCalh0WXo3VXJaNlBibWd2clE1amVsWDBUM3doWDVNM0dXRGRaRFFDQkhxejN1dDdXbnRNMDFseGxjOU9lYWl1aW0zcW5iVDhXZzU5YkptMWJjcUJJTDJIVlBfelFSdGNTMXlITEhGakprTUhBTk5HRGJtWGhDWklzTndOc0dvZm9TV0l5ZXFHOG5SblhQUHNBbzdJMkw2NnVNa1QwNHZPWlVyNHY0R1JqMW1oMWtJdHZKb0ZzaDVNelpxYQ?oc=5)
+
+- 简要概述：中文概述待补译，请查看原文链接。
+
+## 9. [联合国儿童基金会招聘沟通与倡导顾问岗位](https://news.google.com/rss/articles/CBMixwFBVV95cUxORkRvci1Sc1pQWlNUUzhwZUJyYnZZamlJRHNkSVJpb1VSbWNuSVBBUHFVT1JGdjE0MmxJaW9OZkc5aU1nOGxCR1pZWk94WlpTN1UyaS05M0tvYUY4cUdhQVNJN3lWazR2MzJaS3BmV25IdGZBbTdzY1gxNVNZNGdOUXBnTEFOdy1WcjN1ZGYwcDJYanBad3VTTHVqRHVfTGxoR29wRXpCbGVwTVAweG5XMmNBTlpZY1lldV9uRGtpWG13eDR4OGw4?oc=5)
+
+- 简要概述：联合国儿童基金会发布招聘公告，招募一名为期8.5个月的紧急项目沟通与倡导顾问。
+
+## 10. [中文标题待补译](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPWEFxUXhENlA2azdXU1ZtUGVQNDZnREh6eFNaV0V4ZTQ1Y0RCenRkWWNqUDJRRUFLcnRQeFdyRHlZSGpUSTRnSFJUOHBGRi1aYU9YVlJMQWo3NVJvQkdPOXptbW5vRFdIalVtZFVpSGZmM2FBRnZYX0NjbWZUcU1FZ2pGSm5NUDZWOW5fUWgyYi04MEhPT0h2cDlYWDRid3RicUs3dnJtRGlzQXhuUWVqVFJYYVA2YTI3M1FmSUMtal9WdXRvcHo4VTZYWTIzNTFYck9WWlhVYWZzdEpxRGRUOFdFUzBpUWxmcUVLWE1pRjNoSkhHNzdmcUpn?oc=5)
+
+- 简要概述：中文概述待补译，请查看原文链接。
+
+## 11. [联合国儿童基金会招聘数据分析顾问](https://news.google.com/rss/articles/CBMiiwJBVV95cUxObVU1eEIwazBiVDR6bTRBM1FVVHRJY0NSa1RWMjhMXy00Mk9sVXVTZFRPcDlKRktqRzMxSmQ4X0stNzRwUlptVHlpdzhhRDMxUEg4OTkweVVXREo0WE5zLVpVVWhFVDcyVDNQMHg0aWYtZEpUdU4wSWtEa2xOZFVETEZISkJ1Q25aeGl5SFdEdThSYlBVbDZEY0Z0QnI3NFdEb2RMVUxOczFJa0NUR0FPUENCWmtSM0V6UUctSnF0QjczYks3QXdvUUs5dmRnOHdpM010LW1LbjR3NDkwT2I2V3FCZ2tSdWswQVRsVERISHBKTy1FZkpfeG1hQl81eEtEYWhmS1hnWTRWcDg?oc=5)
+
+- 简要概述：联合国儿童基金会（UNICEF）应急计划办公室发布招聘信息，招募一名为期 7.5 个月的远程数据分析顾问。
+
+## 12. [中文标题待补译](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdnFUT2ZBMkJPcExEMlZPU01JaDF5YnIzMUJXLVNMamF2SEo1Ym9qRHpybl9vMFdRZUdwQk5ydlhXQi01dXI0RG05WEhZNWZDaDRiTVpFQ29ORWJGdWNyTG1ndFlXN0lRam12Y0lGVTJDT3c2aEVmcDQzVS1BRF9jSU5IWm94X3lDaThvS1FsMzBTencxRFVVRGsyaU5JOWp0LVNYYmJVM21RQQ?oc=5)
+
+- 简要概述：中文概述待补译，请查看原文链接。
+
+## 13. [中文标题待补译](https://news.google.com/rss/articles/CBMitwFBVV95cUxPdWhKM0RPYzhJbmpSdjFCTE1Ma1ZmS3NsX1ZEVDFqZjQ3SXZqcTVoc3QzSE5BWjNmQ3IzN09hRXlVaFZsTVEyY01GZjBBRXBJdmtXTkxrdzFaX1Q1MzFuRGdMTHdwZ093bXVNdmw5LTJ0YVNKWXhOWGo5aGtrUzNsc2I1bVV1dnJCU0VmYkFHZFoyT25zR21lcG81YVZsU0Y0cXdTUm1DbHFvS1loYWRqcG1iZHBpdFE?oc=5)
+
+- 简要概述：中文概述待补译，请查看原文链接。
+
+## 14. [中文标题待补译](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSE43a05QOURHcG1SOWpzU0dneE9uZk5IcFVfMUZJQXFlZ1pZNlpjVlY5ajFGZGpuNmJ0X2ZtRDB4azA2RUtKWkxSRlBfcGdXd2FVemlkZEZYRksxNkwyRlpIdDc0NDlLdERpNzdOWTU4d25rcVA4QWF5Q1lEQmY5bXV1VVNPWmtDNWl0OWhQc1ZMajE0Rjl4SUlZOWZ3SmRpYzRtWngtaDU0azYxSzh4bEgxeHc4QTYzUS05Tnc4cE1pelJhRDJSb3lSakxsVndZX3dDcTViNlA?oc=5)
+
+- 简要概述：中文概述待补译，请查看原文链接。
