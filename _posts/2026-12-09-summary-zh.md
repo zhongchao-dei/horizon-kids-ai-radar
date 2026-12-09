@@ -6,7 +6,7 @@ lang: zh
 artifact: summary
 ---
 
-> 已分析 32 条内容；本日暂无已核验的正式选题。
+> 已分析 36 条内容；本日暂无已核验的正式选题。
 
 > 请继续查看下方“高价值待核（重点追踪）”，不要把证据状态误读成选题价值。
 
@@ -17,45 +17,43 @@ artifact: summary
 > 以下内容的素材价值达到 7 分及以上，但原文、关键条款、实施细节或当天新增事实仍需确认。它们不是正式选题，不能直接当作已证实结论。
 
 <a id="item-1"></a>
-## [教育部发布《中小学生人工智能素养框架》](https://news.google.com/rss/articles/CBMi0wJBVV95cUxQSnZGVGRvdDhHaHF1bllheUwyLU81bkgxOV83QVA1TFVqZjNVanNFNVdrandiN09vbFl5Z2REZ0paaFFyUkZ4dktjblNXRTlrU2dia1pYemE3MjRlREEzbHNSSnE5a3VWTkZ1cGUyTFd3WkdFSjc2ZUI5LXZ5OHNtSU5wNFJRMmkwWVo2Uzd5RS1lQkt6R0xpYVp0OFhsLVNJSXNpVVpGQTd0NTRBeXlyaGI0LWxLelVSQUo1d0F2M2kxcmlSRGZSMnl0S2tGLUM3MXVJaFJlbEp4allkMkhjZUgyN21mUlp6a0M2ZDUxMWNRRS1UQTRieUh6ZmhJNGw3T2Zhc2RwOE9ZaXZoYUhXZjRkMVB5UU1JUzNIZjNTdTZGNjA3c3EtRjJhVWllRS00eE5fWmZUOGZibk4wd1d1RzBGYkJWQnE4Umw4blc0Zy1FN2c?oc=5) ⭐️ 9.0/10
+## [帮助学生质疑 AI 生成内容以提升批判性思维](https://www.edsurge.com/news/how-ai-can-help-students-to-improve-their-own-thinking) ⭐️ 7.0/10
 
-教育部正式发布《中小学生人工智能素养框架》，旨在系统提升中小学生的人工智能素养与应用能力。
+《EdSurge》发文探讨了如何引导学生改变将 AI 视为绝对权威的心理，转而通过质疑与评估 AI 生成答案来提升自身的批判性思维。 随着生成式 AI 在学习中日益普及，培养学生对 AI 输出的合理怀疑精神，是防止孩子产生思维依赖、维持真实探究习惯的关键。 其核心在于将学生与 AI 的交互模式，从单向的被动获取答案，转变为主动的质疑、辩证对话与事实核查。
 
-rss · Google News 中文：家长、孩子与 AI 学习 · 12月8日 14:03
+rss · EdSurge · 12月9日 00:00
 
-**标签**: `#AI Education`, `#Ministry of Education`, `#K12`, `#Educational Policy`, `#AI Literacy`
+### 高价值待核卡（重点追踪）
+- **这条新闻讲什么**：《EdSurge》讨论了在教学中如何引导学生质疑 AI 生成的答案，以防止学生将其视为绝对权威，进而提升其批判性思维。
+- **标题**：学生做作业盲从 AI 输出？如何在课堂设计中引入“AI 找错与质疑”任务
+- **今天的新意**：EdSurge 最新发表关于在教学实践中引导学生质疑 AI 输出、培养批判性思考的策略探讨。
+- **入口**：学生 AI 素养与学术诚信
+- **钩子**：学生在完成探究性作业时过度依赖 AI 生成内容，缺乏对答案逻辑与事实真伪的评估能力。
+- **关键事实**：文章提出教育者应引导学生建立批判性视角，从将 AI 视为“答题权威”转变为将其视为“需要被质询和核验的对话对象”。
+- **教学环节**：作业与评价反馈
+- **教师真实任务**：教师需要布置能引发学生主动思考、防止直接抄袭或盲信 AI 输出的探究性作业。
+- **AI 具体介入**：AI 生成了针对某一学科主题的初步解答或说明文本。
+- **真正过程问题**：学生直接复制 AI 文本，跳过了批判性阅读、逻辑分析和证据比对的思维训练环节。
+- **教师判断／动作**：教师设计“AI 挑错”任务，要求学生在提交作业时必须附上对 AI 回答的至少两条质问、修改补充或事实核验记录。
+- **学生可见证据**：学生作业中呈现了对 AI 原始输出的红笔批注、改错理由以及引用权威资料比对的证据链。
+- **课程连接**：不建议露出课程
+- **内容目标**：认知
+- **证据成熟度**：需补证据
+- **适用边界**：适用于中高年级各学科教师培养学生数字素养。目前输入材料缺乏具体课堂活动流程与评估量表，待原文核验后可补充具体设计模板。
+
+**背景**: 生成式 AI 工具能够输出语言顺畅但偶尔包含错误或偏见的解答。若缺乏针对性引导，中小学生极易误将 AI 给出的回答当作无可置疑的权威事实。
+
+**标签**: `#AI in Education`, `#Critical Thinking`, `#K12 Learning`, `#EdTech`
 
 ---
 
 <a id="item-2"></a>
-## [AI 如何帮助学生提升自身的思考能力](https://www.edsurge.com/news/how-ai-can-help-students-to-improve-their-own-thinking) ⭐️ 7.0/10
+## [当教师不再伪装“完美形象”：放下专业人设如何重塑师生信任](https://www.edsurge.com/news/what-happens-when-teachers-stop-trying-to-look-the-part) ⭐️ 7.0/10
 
-本文探讨了引导学生质疑 AI 生成答案的策略，帮助他们利用 AI 工具来增强而非替代自身的批判性思维。
+两位教龄相差十年的教师分享了他们在课堂上放下“完美教师”人设的经历，讨论了教师展现真实自我对增进师生沟通与学生成长的积极影响。
 
 rss · EdSurge · 12月9日 00:00
 
-**标签**: `#AI Literacy`, `#Critical Thinking`, `#EdTech`, `#K12 Education`
-
----
-
-<a id="item-3"></a>
-## [英国教育部与 Ofsted 开启学校问责与改进体系新阶段](https://www.gov.uk/government/news/government-and-ofsted-turn-page-to-new-era-of-school-accountability-and-improvement) ⭐️ 7.0/10
-
-英国教育部与学校标准局（Ofsted）联合发布新举措，旨在改革学校评估问责机制并推动学校质量持续提升。
-
-rss · UK Department for Education \(official\) · 12月8日 14:43
-
-**标签**: `#Education Policy`, `#School Accountability`, `#Ofsted`, `#K12 Governance`, `#School Improvement`
-
----
-
-<a id="item-4"></a>
-## [朱诺学区拟定 AI 政策：一线教师反思课堂人工智能应用](https://news.google.com/rss/articles/CBMiswFBVV95cUxQY0lUaHhCS2ZiRkg3SG1mOXc1TV9rTjgxV0hBdjJFdW9tQjVZZnZtb3dRLU1BVmQ0c2ZKZWd3RDdQZ3NHYzhMMW9WNEhDcmVwbE9vd1NMZTFQaWNTNGswVm1fa3hkZFVfNENtSnpJc0NBVnNBWXpTb3JKUGlDbUJfVkNsUWtSVlEyTkw5anRfMkVyc1lRTHBNbTFYRzRoTVRERV82dW9RSXpESUUyRmx4TnQ0TQ?oc=5) ⭐️ 7.0/10
-
-朱诺学区（JSD）正拟定官方 AI 使用政策，当地教师针对课堂中的实际应用情况与规则限制展开反思与讨论。
-
-rss · Google News English: teachers, AI and student learning · 12月8日 21:00
-
-**标签**: `#AI in Education`, `#School Policy`, `#K-12 Teaching`, `#Classroom AI`
+**标签**: `#Teacher Persona`, `#Classroom Culture`, `#Teacher-Student Relationships`, `#Professional Growth`
 
 ---
