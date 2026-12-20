@@ -1,0 +1,21 @@
+---
+layout: default
+title: "K12 AI 全部候选资讯: 2026-12-20 (ZH)"
+date: 2026-12-20
+lang: zh
+artifact: all-candidates
+---
+
+> 保存当天去重后进入 AI 评分阶段的 7 条候选。家长端入选 0 条，教师端入选 0 条。
+
+> 未入选不等于无价值；本表用于回看筛选方向。标题和概述均为中文，链接仍指向原始来源；候选不会仅因未进入前 3—5 条而消失。
+
+| 候选 ID | 中文标题与概述（原文链接） | 来源 | 发布时间 | 分类 | 家长素材价值 | 教师素材价值 | 未入选／待观察原因 |
+|---|---|---|---|---|---|---|---|
+| CAND-0335a33519 | [加拿大BC省小学生数学与阅读评估成绩出现下滑](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLTEtCNmtaRE1DaUI3dTBlSko0N1ZjWUt6YTA4Qkw2THZ6S0d4ekZnc2U4RDVvTi12WFY1SjctdzlORmhXck1BTEtWSThDUnNrSEZpRDRVLW5vQVRtWTMw?oc=5)<br>最新评估报告显示，加拿大不列颠哥伦比亚省（BC省）小学生的阅读与数学基础能力出现明显下滑，引发当地对小学基础教育质量的关注。 阅读与数学能力是小学中高年级后续各学科学习的核心基石。这一下滑趋势提醒家长与教师需重新审视孩子基础读写与数理思维的扎实度。 目前抓取信息仅为新闻摘要，具体的评估分值、年级样本及官方归因细节仍需… | Google News 中文：儿童学习与成长 | 2026-12-20 01:13 | child-growth | 高价值待核 7.0 | 高价值待核 7.0 | 家长：涉及小学中高年级最核心的数学与阅读基础能力变化，对关注孩子读写与数理基本功的家庭具有警示意义。但目前仅有简讯标题，…；教师：反映了小学基础学科（数学、阅读）学业质量的宏观评估趋势，对学科教学重点与学生基础能力退化原因分析有参考价值，需后续… |
+| CAND-b1eda23dcb | [AI生成内容真假难辨：专家建议家长引导子女合理使用科技](https://news.google.com/rss/articles/CBMigAFBVV95cUxQaXZ3R2tjRlNrcmNNNzB0QkRXbXJOU2d5NzJRU0lmTlM1QnhvS0ptR1pDaWdNMnpsdXNtRGZWZTJFdG5BQ2t5UGtGaGtFdDFzUHowSy12enNYZVBHTC1hZENrOG5KLV9UZFZPN1duM1A0V1l0bEZHeFJVaGgyeV9yMA?oc=5)<br>澳门媒体报道观点倡议，面对AI生成内容以假乱真的现状，家长应引导儿童与青少年树立正确的科技使用习惯并提高辨别能力。 | Google News 中文：家长、孩子与 AI 学习 | 2026-12-20 02:37 | family-k12-ai | 待观察 4.0 | 待观察 3.0 | 家长：涉及到家长引导孩子面对AI生成内容与科技使用的议题，但输入仅为新闻标题摘要，缺乏具体的教养案例、实践方法或研究数据…；教师：主要面向家长教育与社会呼吁，未涉及具体的课堂教学、作业设计或学校管理场景。 |
+| CAND-d0eaa72836 | [第九届紫荆杯暨青少年AI视频创作活动在港启动](https://news.google.com/rss/articles/CBMiWEFVX3lxTE56R2RTeGxXWkt6bHp4Ql91WUJ0YXNsUWF5eHViV2dHdDRCdzJ0YjF3U0swVUtjdDk1XzFGTldFY1l3dVRMYzJPU3VpTl8yTkE1djdaaWwzd3o?oc=5)<br>第九届紫荆杯暨青少年AI视频创作活动在香港启动，旨在引导青少年参与AI视频创作。 | Google News 中文：儿童 AI 教育 | 2026-12-19 10:58 | china-k12 | 待观察 3.0 | 待观察 3.0 | 家长：仅为青少年AI视频创作活动启动的新闻简讯，缺乏具体的创作指导、家庭辅导细节或青少年实际学习表现证据。；教师：属于赛事启动信息，未包含课程设计、课堂教案、学生评价或生成式AI创作在教学中的应用细则。 |
+| CAND-17119a3fb4 | [青岛妈妈带6岁孩子参加全球AI大赛](https://news.google.com/rss/articles/CBMicEFVX3lxTE11THZyRXNDUDV1cktXb2xrc0xWNEMtd2steUhtX2dEZV9RMER5YUZBZWpBWnF4TkE1WVJfcDg1UnllMTNyUzdUaVVBZ2FDRG5Ibk9PSXZTSkZxLUxsS2FYeEE2VkVBMndGZUV1NUZyaEQ?oc=5)<br>新闻报道了一位青岛家长带6岁孩子前往武汉参加全球AI比赛的报道，意在展现AI时代的科技启蒙。 | Google News 中文：家长、孩子与 AI 学习 | 2026-12-19 09:20 | family-k12-ai | 待观察 3.0 | 待观察 2.0 | 家长：报道涉及家庭科技启蒙与竞赛参与，但关注对象为6岁儿童（低于3-9年级核心关注段），且内容偏向宣传特写，缺乏具体的学…；教师：与中小学课堂教学、教师教学实践或学校治理无关。 |
+| CAND-8a329f07ad | [从原则到实践：联合国教科文组织在伦敦与卢布尔雅那落地 AI 伦理](https://news.google.com/rss/articles/CBMinwFBVV95cUxQNHU5bEN1cm1PQ2ZWRF9GTFItWE1FWnI4RXRsNGlPa3QyMFNTcDIxYWZCVzNKZUJhQ1dsMWEwUjNLalllSXJHZVlsU0tybEd0VnQycUpzMFhkVXVoMDFGNmNRak9OOWFhY2NLQ1JpZVdSQnprNkNFeTBFYWVIaEc1aFdsS1NvZzYxWDJfTzIwb1ZodWdxLWpPWTBLenJnbzg?oc=5)<br>联合国教科文组织展示了伦敦与卢布尔雅那如何将高层面的 AI 伦理原则转化为具体的城市治理政策与实践。 | Google News：儿童在线安全监管（一手线索） | 2026-12-19 18:35 | child-safety-policy | 待观察 2.0 | 待观察 2.0 | 家长：该文讨论联合国的 AI 伦理原则在城市治理中的落地，缺乏针对 3-9 年级家庭学习、屏幕使用或具体教育场景的事实依…；教师：内容聚焦于城市层面的 AI 伦理政策实施，未触及中小学课堂教学、学科作业或校园 AI 伦理规范的具体落地证据。 |
+| CAND-e299141f12 | [联合国儿童基金会发起2027年人道主义呼吁](https://news.google.com/rss/articles/CBMidEFVX3lxTE1HQUhGa0M4X1NqRk1ucTVhdVp5dDJOZFlxdjdESk1JM3ZzZWsyUTBXMEk4aUZ2ZGxqN0hFRGZmejZBb21OVmp4cXJwT2tLY1hZOXFPQll0RFk2ZDh6ZXQ3TmtMRkppWldUVkxxODhleHFpdUFY?oc=5)<br>联合国儿童基金会发布了2027年全球人道主义援助呼吁公告。 | Google News：儿童在线安全监管（一手线索） | 2026-12-19 14:24 | child-safety-policy | 待观察 1.0 | 待观察 1.0 | 家长：内容属于全球人道主义援助呼吁，缺乏针对中小学阶段（3-9年级）儿童学习行为、家庭教育决策或在线安全监管的具体证据与…；教师：该消息与中小学学科教学、课堂评估、教师专业发展或校园AI应用无关。 |
+| CAND-b02b9521f4 | [联合国儿童基金会招聘公平与包容创新经理岗位](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbEFvNlJnZXJnYVlrcDZwYXhGdFVXS2ZNVGZjYzFGUk95UHlyc0lnM3dwRE9URGczTGtkVTJOUDlrU0RhSUQ1TUZJR2dpZExhV3dBSjB1eHVSaXlFdVZSUHhUTGt5ME9QTkl0UUd4TVBlemtBX3dFOWdqUHNiTkcwYm9rNUxGRnZKcUQxMG4xeFhpMTJ5M05vUXJOX1V4RVNGT3l3NXNaMDlNLUlMRDFNSzh4TUxPaE9rTkFENG5EMHNUXzZLWEJGNmUxdERhYkI1MHhOZ2c2Zkp3b3VHQ3pqdnhMNV9HZXIwYTJJ?oc=5)<br>联合国儿童基金会（UNICEF）发布了学习创新中心公平与包容创新经理（P-4级别，364天临时聘用）的招聘信息。 | Google News：儿童在线安全监管（一手线索） | 2026-12-19 18:46 | child-safety-policy | 待观察 0.0 | 待观察 0.0 | 家长：该内容为机构招聘信息，不包含任何针对中小学生学习、家庭育儿或AI教育应用的具体洞察与指导。；教师：该内容为招聘公告，缺乏教学实践、课程设计或课堂管理的实际参考价值。 |
