@@ -1,0 +1,27 @@
+---
+layout: default
+title: "K12 AI 低分待观察资讯: 2026-12-21 (ZH)"
+date: 2026-12-21
+lang: zh
+artifact: low-score-watchlist
+---
+
+> 收录当天未进入家长端或教师端选题池，且两端评分均低于 4.0 分的 4 条资讯。
+
+> 仅供回看方向，不进入长期知识页，也不代表内容错误或永远无价值。
+
+## 1. [第二届AI全学段教育新生态论坛在成都举行](https://news.google.com/rss/articles/CBMifkFVX3lxTFBieHdJbG1sc2F0Y2VVWlpPWUxCeWM0bUpFMjlxbGxielZGX1k2cWNqSWxxVVZtRGJBOVZ6d09ZdldBanZTUmEzRzlxNWZHYmJROUthM0ZNZ1dkTFBxcVRuNFpoT3pDSWlFUW5WMWdSQ0lSZGtuamQ5cHBCM2hwZw?oc=5)
+
+- 简要概述：第二届AI全学段教育新生态论坛在蓉举行，“张澜讲坛”同步首次开讲。目前仅有活动举办消息，缺乏具体论述与实践细节。
+
+## 2. [AI教育加速普及 全球市场迎增长机遇](https://news.google.com/rss/articles/CBMisgJBVV95cUxObDIzTXpLeTc0WEh2eENRaTFWa3BiWHFkdjI2cENJNnpicnJ0djVoeU41NldIT3JMZUVWZkVROTJjMWZfdG9rSk9BelJXZ0gwQ19kSzdQZGFBR3AzVHktbXNwaFVwNnJNV0pGTVR4ZUN6VXZWUW1zSWVtR3JmM0FtbWdnbS1yYjB3YXktRTFnbkhweWNXSWlKLTJNdUczQk0xMVgyMENRWVRqTWZ3OUwwMDg5cTBDcTZKa0duZzBRdExNd1BESUhmdi1qTWEyVndaSmZxaTRlemtzOW1iSGRHMkhwSEZuT2o1dkZoLVlrSUJXYWFZUGpVOUZOdmFjRHF5enZVQVhYbWd6RXBEc0JpTE5mNlI2ZzVDZ1FJeWtOaFcyZzlHN3dTQm1LODBvcGZibHc?oc=5)
+
+- 简要概述：报道简要提及全球AI教育加速普及以及相关市场迎来的商业增长机遇。
+
+## 3. [中文标题待补译](https://news.google.com/rss/articles/CBMijAFBVV95cUxNaUEtRkhNT1RIN0FDYk9nTEpIQXY4bTh1c1J6aDliQkM4QWE4ZmhfZUtIZWZXS1V3VVg4N2pEbkZvaHlha0JtOVRQNjhZNzRqb1BJWFpvUjE1RjBFNlJzNHNxVTRBSFFXSFpwMmdqdDRhLUxqb3ZPU2RUNjl6TS1uVEFmZWJkOGVuLVJxWQ?oc=5)
+
+- 简要概述：中文概述待补译，请查看原文链接。
+
+## 4. [中文标题待补译](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbEFvNlJnZXJnYVlrcDZwYXhGdFVXS2ZNVGZjYzFGUk95UHlyc0lnM3dwRE9URGczTGtkVTJOUDlrU0RhSUQ1TUZJR2dpZExhV3dBSjB1eHVSaXlFdVZSUHhUTGt5ME9QTkl0UUd4TVBlemtBX3dFOWdqUHNiTkcwYm9rNUxGRnZKcUQxMG4xeFhpMTJ5M05vUXJOX1V4RVNGT3l3NXNaMDlNLUlMRDFNSzh4TUxPaE9rTkFENG5EMHNUXzZLWEJGNmUxdERhYkI1MHhOZ2c2Zkp3b3VHQ3pqdnhMNV9HZXIwYTJJ?oc=5)
+
+- 简要概述：中文概述待补译，请查看原文链接。
