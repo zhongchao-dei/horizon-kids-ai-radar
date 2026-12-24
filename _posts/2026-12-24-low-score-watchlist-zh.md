@@ -1,0 +1,47 @@
+---
+layout: default
+title: "K12 AI 低分待观察资讯: 2026-12-24 (ZH)"
+date: 2026-12-24
+lang: zh
+artifact: low-score-watchlist
+---
+
+> 收录当天未进入家长端或教师端选题池，且两端评分均低于 4.0 分的 9 条资讯。
+
+> 仅供回看方向，不进入长期知识页，也不代表内容错误或永远无价值。
+
+## 1. [对话商洪亮：AI赋能本地化培优](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQeTNPbzA2cXFfcVl4VWV6RVROSTl3QnotbnE1UjJTdE1sWW54X3g3M2lWeHM1TDhqZ3p6aGtBUkxRckRDaFc5YWNrZTZBckcwdWducHVtdnd1U0VJUmNZbFpGVjhhdW8zQXEtWDJ5UURydHdFZXVCUUdtckpwVmNxUWpiU2NXd1NuZVNLMlZIdW9xNTY0MmxnLXNTM2hLc0s1bzUxb056WktZem5NRHJja0I1dDhYVENXOUliV2pXSjhwN0F6S0g3azB1cVljTTBYakFzbTlzcG00dEZ5UzVqc09LU2htQXRHTUlkeWYwY0RqdzlxZDg5a1RVWQ?oc=5)
+
+- 简要概述：该报道为关于AI在本地化培优/校外辅导中应用的行业访谈新闻，未呈现具体的教学细节或可验证的学习效果数据。
+
+## 2. [英国教育部发布开放学院与自由学校透明度数据](https://www.gov.uk/government/publications/open-academies-and-academy-projects-in-development)
+
+- 简要概述：英国教育部更新了英格兰地区已开办及筹建中的学院、自由学校、工作室学校和大学技术学院（UTC）的例行透明度数据。
+
+## 3. [英国教育部发布学前教育人员数字设备医疗豁免模板](https://www.gov.uk/government/publications/early-years-digital-device-medical-exemption-template)
+
+- 简要概述：英国教育部发布了一份官方医疗豁免证明模板，供医疗专业人员为需要因健康状况携带数字设备的学前教育从业人员开具证明。
+
+## 4. [中文标题待补译](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9nQnZRZ2dSQ25wck1fM0V2TFdtaHJLNTFROW8wWGk1UTdTWFpWN3ZIYWZSb3V5YkpWOWZKNmE5blVYY1pLQldsZUNrQXFvZw?oc=5)
+
+- 简要概述：中文概述待补译，请查看原文链接。
+
+## 5. [中文标题待补译](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OSlF0TE9TTVRmbHQ2b1BiSXRiRkZYMFU1OXRSeVctdS0wUlpNOXhtOUJ5TVpFVU5scjR1SnNSeXJWZnhwM3BSYXFjQXdseElnZkhhVGs3VEN1OVhsQkpwME5wV2o0Zw?oc=5)
+
+- 简要概述：中文概述待补译，请查看原文链接。
+
+## 6. [中文标题待补译](https://news.google.com/rss/articles/CBMiogJBVV95cUxOUjdhbUVRQ2hKVzJPNUszNzBVM2NpT0ZRWk1ITF9GS0NZSXpFNzRhYUlFYktlSjVqTGQ5TkVwOHMzaGRFam5pZURQdkUtTTBPdFJKZjV2Mi11ZDlOaDhNNU50NDlPbjUwc1l2RF9FdnNrejFIZzVmQzJRclE4RFM1bTlzWjdJWnBLZC1SbDlQNTNQR1VCRzBlLUJSWmxlWVo0dGpiY1NkV3Y1dUx6WFZKNExQcnJYaGVKRjJOdTctMml1UTJya21GMC1BQS1haFZ3bFRqaUVQelNqT3BxaHQwZExLck9obWRBQnFMbzBpNWtLeTRocmlDMjR0eHlHTkZ0RXpKcVpteGFJNFE1R2JVMzQyRTN3dlVHMm1IbUlKVmlGd9IBpwJBVV95cUxPWWFNUGNxUWJmQXc3VThaNWhPUGRSZ21YblpXVUdyRm14UWJLVXZhTlJuUEExUDRwUlQzSklWM3V2UTF6TmZhOHVDTS1JS3Z4ZWZxYVB6X2o2UVJHY1BjYlAxaUdUTjNZQWdHbUpTMm9tM2NsMmhXZXN0S2twbVFHQnpKYkdlRXRPOUJmVnJrd1M1LXJIcHdXM2tsTUtIbFlDZ1JMUHRPdWh4Q09ZTlJialJ3a09GLTdrMmVxRUR1RlRSU3UteWZxeHJ3ajFFZE5KR25VZkdwRXlkUTlvQlRSSkJoVGdiVDhlV1VQelRkMXlGd2Q3T1lhdkpKcUVrNG1ET1c4eDgtZDlsRnZKMzFYQktQNHo2c1hiOGdJNjJ6aTl3NUVBb0o0?oc=5)
+
+- 简要概述：中文概述待补译，请查看原文链接。
+
+## 7. [中文标题待补译](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOM3FIcHF6ZmhZXzFBQl9acnNHbjhJWVVmTDNQRVl1NmVYVWctN1llcVowUVZ2VU9obHJTTXpQcXlOaUpCeHBsMFIzOVlIcWQ1b2k2S3VmTTItT3VuWENFU1RyM1N3MjROalhfX0taV1E1WEFlMXRiek1xZk9jRFAteUp2T1g1cGdZeWZyY2JEcGN2M2RxeDF2eHhGeV80UV9vNlQ2aDdKVmtLTXBiOGE3TWE1VFhaUmhmNC1zUTZFYXdPNVFHd2xKeWNkN1ZHbHVsR0lJUUJBQTJuUHNyR2RwQXB1MHBfUQ?oc=5)
+
+- 简要概述：中文概述待补译，请查看原文链接。
+
+## 8. [中文标题待补译](https://news.google.com/rss/articles/CBMizAFBVV95cUxNOGFoYWJFX1ZjbGhHVE9yTndXRlVJZTloRWpxMHh4Z0ZnOWlwUkw2cm90d0g5Y1Nmb3pjSGtxYUt2NlVMamw4VE1wMkFWUzJlZ2xaVy1Sci1uZk9IcVh1dmVkZUVSMFFyRHN6TmNEanBCcTFTdTZyWlNTMk0yTDZ1T3lvUHBOZ3k1MlhQQVpqR1N6TTYyc1dzRjBRSUV1Wm16ZHRJeHJyTTdfM3VQM1BXaTl0VERraW1ReGRqLUg4TDFrSjIxMFl1djJvbkk?oc=5)
+
+- 简要概述：中文概述待补译，请查看原文链接。
+
+## 9. [中文标题待补译](https://news.google.com/rss/articles/CBMixwFBVV95cUxNdGVnTkt6R2lKd29WNDMtaW5seWNMTFdyRUdXajYxQU0zTWNaMzdtempubHhSYTRVcGUyTVFBOHhBRHRDMWNwR1FqQmhNeEhCYlVTR2gyb0lkQkVJbmtlSGtHeHozaU53R1VTTk40Z3lyT2lLbl9weS1BV2NSbWY1SE44SWU5SGRhMHh2V3ZBY2R3M19vU3ZiWVNnUV82VVk5WnhHX2lnMWFlUGdyLWJ1emNsd2s3enZfWUhUSTFCVWlOdmtxMkRR?oc=5)
+
+- 简要概述：中文概述待补译，请查看原文链接。
