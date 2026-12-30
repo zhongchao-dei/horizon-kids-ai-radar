@@ -1,0 +1,63 @@
+---
+layout: default
+title: "K12 AI 低分待观察资讯: 2026-12-30 (ZH)"
+date: 2026-12-30
+lang: zh
+artifact: low-score-watchlist
+---
+
+> 收录当天未进入家长端或教师端选题池，且两端评分均低于 4.0 分的 13 条资讯。
+
+> 仅供回看方向，不进入长期知识页，也不代表内容错误或永远无价值。
+
+## 1. [新加坡学前教育机构 Trehaus 借助 AI 工具推动早期教育普及](https://news.google.com/rss/articles/CBMiygFBVV95cUxNODFHcjdnYktLUVRyXzJvRUE3dkxOZ1VOM0VNU1ltUUN6UF9IQ2V2YVI0OXpBR0JDOTM4RVVMTlk1V3I3VFBsTUZ4Y21DX191d1ROay13dENEWmxkYUpmUVJsc1cxWGw5NnRUYVk4NENZMVBMVVhpaDhjbEtjYmNudWVHam5FUGJkaWYybWdvdGk4eUdnc19qa3BDc1VDWHRIa3JQMEM5dms0cFdwbmc3Q242YVFNVVlNZDBKbGFUOU0xUHplNXJMZF9B?oc=5)
+
+- 简要概述：报道介绍了新加坡学前教育机构 Trehaus 如何利用人工智能工具降低早期教育门槛，推进学前教育的普及化。
+
+## 2. [AI在北京，已经“+”到这份上了！-业务信息](https://news.google.com/rss/articles/CBMiekFVX3lxTE1IZkNFdXFwTXZSaU9rU1lqRlNWaFRYRnJoTE1rNkM0Qy0xM3JJaXpZcl9TQV9zM0NCWHF5VTM5bTRQMWJYS3FoV0hXdnZUVWhCQVRRU1Q5SkMtWFotYjQzM01ZSGJSTGlCSjNORW1xUlBmQ2xZSkRUQWFR?oc=5)
+
+- 简要概述：北京市发展和改革委员会发布关于北京市推进人工智能与多领域深度融合（‘AI+’）的综合业务信息。
+
+## 3. [绿豆豆英语获多鲸“年度AI教育产品创新奖”](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9PejBFU3Z5bS1BSWxUUWV3RV95WWlKeFl5WGJfbW1CYTIyQ0lwVmUtbmZ2el9WVVVQRXhNd0JfLS11dVpsMGU5RUxVdVY?oc=5)
+
+- 简要概述：报道提及绿豆豆英语获得多鲸颁发的“年度AI教育产品创新奖”，属于商业奖项宣发。
+
+## 4. [2026全国十大教育新闻](https://news.google.com/rss/articles/CBMieEFVX3lxTE4zUGVUa3BHcFVZN0pna3lmTTVQYmtVV2JFRDNwODdIMGJ2R3dxTzYyM2FrQWxaRGhpQ1JaUS1YZHg5Y3FfUjAybnUzRm5aQV82N1E4SGtOS211WjI2Yk1TcTNhS2NXdXgzSW4tYzlwTG1heW5sS29OSQ?oc=5)
+
+- 简要概述：该条目仅为一个新闻标题链接，缺乏具体的文章内容、事件细节或明确的教育事实支撑。
+
+## 5. [协同联动释放新动能 2025年京津冀区域协同发展指数稳步提升](https://news.google.com/rss/articles/CBMib0FVX3lxTE04Y0RnTm9yeHBaS0J2R1FOTllBUHRwNlhtbzFhejVHXy1jS0l4WjMtblF5a0pldHNJTERHdkV1cVgwUW5GblFxOU9mcktabEcxcnQ1VmdkU1d4NElsbmlxeGtSUDVFV3ZOaUMwRzJDQQ?oc=5)
+
+- 简要概述：国家统计局发布数据显示，2025年京津冀区域协同发展指数稳步提升。
+
+## 6. [中文标题待补译](https://news.google.com/rss/articles/CBMie0FVX3lxTE5fZkR6VVJ4WEVyZW9HUFRhNktlODQxUkxvc0IweVFzckc0Y1pRdWY1SHdPM1BTSmVrbTljQUpVM3QzalI1ai1VdkxpQWdZaWdmSV9pOUZvUUJBLUJyTzQ0RTcwQ1ZPWFM0RXMwY29zR21ubjhFREY4cmRkWQ?oc=5)
+
+- 简要概述：中文概述待补译，请查看原文链接。
+
+## 7. [中文标题待补译](https://news.google.com/rss/articles/CBMiigFBVV95cUxPTlljMnB1eEcwRFRObWg4aHlRWjJtdnBHUzV2WkZhbzRELVJKRlIzcjNETnZTTENEZnZraHdEa0FjeWo3SE5WTHRaVXJZVm9nOHo2QS12MHJOMXNoVUFpcWNXZHJqckRhN2E5RFZGU0dMQmdDTVotOTd4ZHFVVTZvcElNOS12b0EtcWc?oc=5)
+
+- 简要概述：中文概述待补译，请查看原文链接。
+
+## 8. [中文标题待补译](https://news.google.com/rss/articles/CBMijgFBVV95cUxNY3JsQVM4LTBrMGs0M1l3cEltWGZuOE5EWXBVVmhtd01YbVdCTXlKSEdVUWxFTlVqMHVad0FQTkNfbi1meTBzQlVzZWpoc0lXZ2JDYW1GTmFoNmljUFVDcUZSam5Ld00xMng5LUJCMzl4WWFTcnNOQTUtNEl6MWtYYVUySWZIWm0zd1hJT1V3?oc=5)
+
+- 简要概述：中文概述待补译，请查看原文链接。
+
+## 9. [中文标题待补译](https://news.google.com/rss/articles/CBMitwJBVV95cUxNdnpSX292aVVHbzQzMDBTMXFmY19ST3JXb3FsWXhxeWREbll2VmI2TTh2VUtndFFPUHVqQUlVSTRvUy1sU1V6V1FseHUtak5zRXpZNHcwLWxNYkZ6b0E0bnNRbzYwRWo0VWNqUEwwdXNRWS1RMjRnNjY5RkNmWGt5bmNJZER3QVNwZlJ0ZTJnX3EtWFJSWGkxZmFCNThNdDI1VzJnNHhzZS0wVk5WdC1VSG16MzhVTnNqUkp6YUQ1Z3NHMmJvdGdMREVyMFhqYlJEUWFXaFRtSTlnSjBTalF3LWlZZF9jRmNnVkYwU2k0a3RaY3IyQUZiMWVrWWpYSWJUYkJydU1NRmRzeGZNcVdNd2RPWXp6b3lTVlBoUDdMekhIcS1Eb1VMd3FUVDl5RktSVnltM1FCUQ?oc=5)
+
+- 简要概述：中文概述待补译，请查看原文链接。
+
+## 10. [中文标题待补译](https://news.google.com/rss/articles/CBMipgFBVV95cUxNb2o2elVuNUdPbW1IYmhsUmxmN1Y3NnVVOUliT09uS0cxdUh1cXFuV0FzRmljLUZ4YTdHeHFjY0pIaHZieDREclE1Xy1VSEVpN3FfTHpfdDJRSHlOR3pLS2tNQ3k0blM3TFJmTW9sR3UwOGp4TTZPNl9jMFB2N3I1QTNXODloWG5vdURLNndjYkJ2cmhmTjZWcFpieHlNYjJZbldUcDVn?oc=5)
+
+- 简要概述：中文概述待补译，请查看原文链接。
+
+## 11. [中文标题待补译](https://news.google.com/rss/articles/CBMizAFBVV95cUxQQTJTRkVTODhqZFpVNXlmdERRWVRzT3Q5SmR6THZ1emc5dGxCX1FkZkRxdWRacm1qQ3FHc2RWUHU3ZHAtOG1tZnI2bDQ3MWEyZkVydXIzSjhNcVFMY3pMVWxPeGdZNmlSemRaVWVHNmI1UzJRcV9hU1RrejNyUXZMdHEzdG5SOVlaZ1NmblBuR0V5ZWJVRmRXYjlJclN5Mjh4NjN1WGZVTHdLWDRUU1pvWjc3RXNKNkdhVEFxUHRaUDNtT0c4U1M4cTRtOFU?oc=5)
+
+- 简要概述：中文概述待补译，请查看原文链接。
+
+## 12. [中文标题待补译](https://news.google.com/rss/articles/CBMiywFBVV95cUxPTFY4eFo0SmJJWm55dmVUU19ad0ZNSXlFM281dnFaVUNfeFlMMmhTYzR2ZUFfSmVqY1Q3NjEtdi02ODlNb1huejlCcEJ3ZWNWdXhDMmRfQU9nVGd1M0dIQjFfM1B1WklMQndNcW5obGIwSDg4Q0V5MTBEVnZWa21TVXlOc2VmQjAzV3pLZDVfamFtOV9aOUh2bmV0eER5bkxkb1ctVWdQekk1WG45Qml6ck9iZFZnYWdyVXNESUdmVjNDUjFtQVl0ZXdvUQ?oc=5)
+
+- 简要概述：中文概述待补译，请查看原文链接。
+
+## 13. [中文标题待补译](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTlJFamRqWTE1Z3pxN19aV2ZGU2lFMWFHazJoZnV3OTVuQzNnVXJCRGJEVFhJUzBwRkN1Q1AtZWdSQTFlSjhHa25TUGNDdEJPR1U5RWxhVVRjb0ZKY2pMUTdPRXl1RXRrVWpQSDUwRDI3Nko1RWppc3d5eFBvUC1YX1V0Y2l1elpvWVdXeWVzMDg2S1pmZjVvTzF2bzBpS3M4OEE1R0VEdk5pVTJmZHlmVnFVS3pHbmdLVTBFRUYxbWQ2Uy1OQVQySU02WFN2WThHRTktVDQyRVBUeEU3RTlieVg2eU5zSGM?oc=5)
+
+- 简要概述：中文概述待补译，请查看原文链接。
